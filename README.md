@@ -1,6 +1,6 @@
-# 3D · AIGC · Creative Technologist
+# AIGC · Creative Technologist
 
-> **3D × AI × Vibe Coding × 实时图形**
+> **AI × Vibe Coding × 实时图形**
 
 
 # 💫 软件与工具
